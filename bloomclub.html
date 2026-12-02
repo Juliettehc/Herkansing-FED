@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CABAU | Bloom Club</title>
+    <!-- HTML opgebouwd aan de hand van eigen breakdownschets en FED-lessen. -->
+    <!-- Bron: structuur gecontroleerd met feedback van Claude (AI), zie bronnenlijst in readme -->
+</head>
+<body>
+    <!-- id op main is nodig voor de skip-link -->
+    <a href="#main">Ga direct naar de inhoud</a>
+
+    <header>
+        <ul>
+            <li>Gratis verzending vanaf €50</li>
+            <li>Voor 23 uur besteld, vandaag verzonden</li>
+        </ul>
+        
+        <nav aria-label="Hoofdmenu">
+            <button type="button" aria-expanded="false">Menu</button>
+            <ul>
+                <li><a href="nieuw.html">Nieuw</a></li>
+                <li><a href="voordeelpakketten.html">Starterspakketten</a></li>
+                <li><a href="bloomclub.html">Bloom Club</a></li>
+            </ul>
+        </nav>
+
+        <a href="index.html">
+            <img src="images/logo.svg" alt="CABAU home">
+        </a>
+
+        <nav aria-label="Snelle links">
+            <ul>
+                <li><button type="button">Zoeken</button></li>
+                <li><a href="favorieten.html">Favorieten</a></li>
+                <li><a href="winkelwagen.html">Winkelwagen</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section>
+            <h1>Jouw toegang tot exclusieve rewards, drops &amp; experiences</h1>
+            <img src="images/bloom-hero.jpg" alt="Vrouw zit op een bank en leest een magazine">
+            <p>Word lid van de Bloom Club en spaar punten bij elke bestelling. Wissel je punten in voor exclusieve cadeaus, kortingen en extra voordelen.</p>
+            <a href="aanmelden.html">Word lid</a>
+            <a href="inloggen.html">Inloggen</a>
+        </section>
+
+        <section>
+            <h2>Hardlopers</h2>
+            <button type="button">Vorig product</button>
+            <ul>
+                <li>
+                    <article>
+                        <h3>Protein Pops - Chocolate</h3>
+                        <img src="images/protein-pops.jpg" alt="Verpakking Protein Pops Chocolate">
+                        <p>Milk Chocolate</p>
+                        <p>€12,95</p>
+                        <button type="button">Toevoegen aan winkelwagen</button>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>Creatine Sachets - Cherry</h3>
+                        <img src="images/creatine-sachets.jpg" alt="Verpakking Creatine Sachets Cherry">
+                        <p>Cherry</p>
+                        <p>€12,95</p>
+                        <button type="button">Toevoegen aan winkelwagen</button>
+                    </article>
+                </li>
+            </ul>
+            <button type="button">Volgend product</button>
+        </section>
+
+        <!-- ol, want de niveaus hebben een volgorde -->
+        <section>
+            <h2>Bloom Club membership</h2>
+            <ol>
+                <li>
+                    <article>
+                        <h3>Dreamer</h3>
+                        <img src="images/dreamer.jpg" alt="">
+                        <p>Brons</p>
+                        <p>0 - 119 punten</p>
+                        <ul>
+                            <li>Eenmalig gratis Sips Try-Out Box (t.w.v. €9,95)</li>
+                            <li>Extra punten bij de eerste bestelling van een vriendin</li>
+                        </ul>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>Believer</h3>
+                        <img src="images/believer.jpg" alt="">
+                        <p>Zilver</p>
+                        <p>120 - 449 punten</p>
+                        <ul>
+                            <li>Exclusieve rewards</li>
+                            <li>Vroege toegang tot nieuwe producten</li>
+                            <li>Dubbele puntendagen</li>
+                            <li>€5 voucher</li>
+                        </ul>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>Achiever</h3>
+                        <img src="images/achiever.jpg" alt="">
+                        <p>Goud</p>
+                        <p>450+ punten</p>
+                        <ul>
+                            <li>Dubbele puntendagen</li>
+                            <li>Exclusieve toegang tot CABAU events</li>
+                            <li>Exclusieve rewards en sales</li>
+                            <li>Als eerste toegang tot nieuwe producten</li>
+                            <li>€10 voucher</li>
+                        </ul>
+                    </article>
+                </li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Ledenvoordelen</h2>
+            <article>
+                <hgroup>   <!-- bron 3 -->
+                    <p>Ledenvoordeel 01</p>
+                    <h3>Bloom Club-only producten</h3>
+                </hgroup>
+                <img src="images/ledenvoordelen.jpg" alt="Exclusieve producten van de Bloom Club">
+                <p>Shop producten die exclusief verkrijgbaar zijn voor Bloom Club-leden.</p>
+            </article>
+            <button type="button">Volgend ledenvoordeel</button>
+        </section>
+
+        <section>
+            <h2>Hoe spaar je punten?</h2>
+            <a href="https://cabaulifestyle.com/cart">
+                <img src="images/icoon-winkelwagen.svg" alt="Naar de winkelwagen">
+            </a>
+            <p>Voor elke €1 die je uitgeeft, verdien je 1 punt.</p>
+            <button type="button">Volgende manier om punten te sparen</button>
+            <a href="nieuw.html">Shop nu</a>
+        </section>
+
+        <!-- niveaunaam verandert later met JS, aria-live leest dit voor -->
+        <section>
+            <h2>Beloningen</h2>
+            <p aria-live="polite">Dreamer</p>
+            <button type="button">Volgend niveau</button>
+            <ul>
+                <li>
+                    <article>
+                        <h3>Daily Affirmation Sticker Set</h3>
+                        <img src="images/sticker-set.jpg" alt="Daily Affirmation Sticker Set">
+                        <p>35 punten</p>
+                        <a href="inloggen.html">Log in om te verzilveren</a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>Free Bloom Socks</h3>
+                        <img src="images/bloom-socks.jpg" alt="Roze Bloom Club sokken">
+                        <p>100 punten</p>
+                        <a href="inloggen.html">Log in om te verzilveren</a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>Shaker</h3>
+                        <img src="images/shaker.jpg" alt="Gele CABAU shaker">
+                        <p>100 punten</p>
+                        <a href="inloggen.html">Log in om te verzilveren</a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>Self-Care Sips Try-Out Box</h3>
+                        <img src="images/try-out-box.jpg" alt="CABAU Self-Care Sips Try-Out Box">
+                        <p>115 punten</p>
+                        <a href="inloggen.html">Log in om te verzilveren</a>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Vrienden uitnodigen</h2>
+            <article>
+                <hgroup>   <!-- bron 3 -->
+                    <p>Je vriendin krijgt</p>
+                    <h3>10% korting op haar eerste bestelling</h3>
+                </hgroup>
+                <p>Bij aanmelding voor onze nieuwsbrief. Fijn dat je erbij bent!</p>
+            </article>
+            <article>
+                <hgroup>  <!-- bron 3 -->
+                    <p>Jij krijgt</p>
+                    <h3>200 punten</h3>
+                </hgroup>
+                <p>Ontvang 200 punten wanneer je vriendinnen hun eerste aankoop doen.</p>
+            </article>
+            <a href="inloggen.html">Log in om te delen</a>
+        </section>
+    </main>
+
+    <footer>
+        <nav aria-label="Community">
+            <h2>Community</h2>
+            <ul>
+                <li><a href="app.html">Cabau App</a></li>
+                <li><a href="blog.html">Cabau Blog</a></li>
+                <li><a href="subscriptions.html">Cabau Subscriptions</a></li>
+                <li><a href="giftcards.html">Giftcards</a></li>
+                <li><a href="creative-hub.html">Creative Hub</a></li>
+                <li><a href="bloom-journeys.html">Bloom Journeys</a></li>
+                <li><a href="bloom-talk.html">Bloom Talk</a></li>
+                <li><a href="bloomclub.html">Bloom Club</a></li>
+            </ul>
+        </nav>
+
+        <nav aria-label="Informatie">
+            <h2>Informatie</h2>
+            <ul>
+                <li><a href="account.html">Mijn account</a></li>
+                <li><a href="ons-verhaal.html">Ons verhaal</a></li>
+                <li><a href="vacatures.html">Vacatures</a></li>
+                <li><a href="recensies.html">Recensies</a></li>
+                <li><a href="retourneren.html">Retourneren</a></li>
+                <li><a href="hulp.html">Hulp &amp; Ondersteuning</a></li>
+                <li><a href="samenwerken.html">Zakelijk / Samenwerken</a></li>
+                <li><a href="retail-partners.html">Retail &amp; Partners</a></li>
+            </ul>
+        </nav>
+
+        <section>
+            <h2>Loyaliteitsprogramma</h2>
+            <p>Word gratis lid van onze Bloom Club en spaar voor korting, exclusieve producten en nog veel meer voordelen.</p>
+            <a href="bloomclub.html">Bekijk beloningen</a>
+        </section>
+
+        <section>
+            <h2>Ontvang 10% korting op je eerste order</h2>
+            <p>Meld je aan om op de hoogte te blijven van het laatste nieuws en de nieuwste producten.</p>
+            <form action="#" method="get">
+                <label>
+                    E-mailadres
+                    <input type="email" name="email" required>
+                </label>
+                <button type="submit">Aanmelden</button>
+            </form>
+        </section>
+
+        <label>
+            Taal
+            <select name="taal">
+                <option value="nl">Nederlands</option>
+                <option value="en">English</option>
+            </select>
+        </label>
+
+        <nav aria-label="Sociale media">
+            <ul>
+                <li><a href="https://www.instagram.com/">Instagram</a></li>
+                <li><a href="https://www.facebook.com/">Facebook</a></li>
+                <li><a href="https://www.tiktok.com/">TikTok</a></li>
+                <li><a href="https://www.youtube.com/">YouTube</a></li>
+            </ul>
+        </nav>
+
+        <nav aria-label="Juridische informatie">
+            <ul>
+                <li><a href="retourneren.html">Retourneren</a></li>
+                <li><a href="voorwaarden.html">Algemene voorwaarden</a></li>
+                <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>

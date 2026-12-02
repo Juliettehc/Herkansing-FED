@@ -1,21 +1,261 @@
 <!DOCTYPE html>
 <html lang="nl">
-	
 <head>
-	<meta charset="UTF-8">
-	<meta name="author" content="jouw naam">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	
-	<title>Howdy FED2526</title>
-	
-	<link href="styles/style.css" rel="stylesheet">
-	<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CABAU | Home</title>
+    <!-- HTML opgebouwd aan de hand van eigen breakdownschets en FED-lessen. -->
+    <!-- Bron: structuur gecontroleerd met feedback van Claude (AI), zie bronnenlijst in readme -->
 </head>
-
 <body>
-	<h1>Howdy FED2526</h1>
+    <!-- id op main is nodig voor de skip-link -->
+    <a href="#main">Ga direct naar de inhoud</a>
 
-	<script defer src="scripts/script.js"></script>
+    <header>
+        <ul>
+            <li>Uit 92.000+ reviews</li>
+            <li>Gratis verzending vanaf €50</li>
+        </ul>
+
+        <nav aria-label="Hoofdmenu">
+            <button type="button" aria-expanded="false">Menu</button>
+            <ul>
+                <li><a href="nieuw.html">Nieuw</a></li>
+                <li><a href="voordeelpakketten.html">Starterspakketten</a></li>
+                <li><a href="bloomclub.html">Bloom Club</a></li>
+            </ul>
+        </nav>
+
+        <a href="index.html">
+            <img src="images/logo.svg" alt="CABAU home">
+        </a>
+
+        <nav aria-label="Snelle links">
+            <ul>
+                <li><button type="button">Zoeken</button></li>
+                <li><a href="favorieten.html">Favorieten</a></li>
+                <li><a href="winkelwagen.html">Winkelwagen</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section>
+            <h1>Match jouw stijl</h1>
+            <img src="images/hero.jpg" alt="CABAU producten in de kleuren Sage Green en Stone Grey">
+            <p>Maak kennis met Sage Green en Stone Grey. Twee nieuwe kleuren voor jouw favoriete CABAU essentials.</p>
+            <a href="nieuw.html">Ontdek de nieuwe kleuren</a>
+        </section>
+
+        <section>
+            <h2>Voor de vrouw die wil groeien. Op haar eigen manier.</h2>
+        </section>
+
+        <section>
+            <h2>Hardlopers</h2>
+            <button type="button">Vorig product</button>  <!-- scrollt in de lijst -->
+            <ul>
+                <li>
+                    <article>
+                        <h3>Protein Pops - Chocolate</h3>
+                        <img src="images/protein-pops.jpg" alt="Verpakking Protein Pops Chocolate">
+                        <p>Milk Chocolate</p>
+                        <p>€12,95</p>
+                        <button type="button">Toevoegen aan winkelwagen</button>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>Creatine Sachets - Cherry</h3>
+                        <img src="images/creatine-sachets.jpg" alt="Verpakking Creatine Sachets Cherry">
+                        <p>Cherry</p>
+                        <p>€12,95</p>
+                        <button type="button">Toevoegen aan winkelwagen</button>
+                    </article>
+                </li>
+            </ul>
+            <button type="button">Volgend product</button>  <!-- scrollt in de lijst -->
+        </section>
+
+        <section>
+            <h2>Nieuwe Artikelen</h2>
+            <p>Ontdek wat er nieuw is bij Cabau!</p>
+            <ul>
+                <li>
+                    <article>
+                        <h3>Focus Gummy</h3>
+                        <img src="images/focus-gummy.jpg" alt="Verpakking Focus Gummy">
+                        <p>NEW</p>
+                        <p>5 van 5 sterren</p>
+                        <p>€27,95</p>
+                        <ul>
+                            <li>Goed voor het concentratievermogen</li>
+                            <li>Vitamine B12 ondersteunt het energieniveau</li>
+                            <li>Zonder toegevoegde suikers</li>
+                        </ul>
+                        <button type="button" aria-label="Favoriet: Focus Gummy">Favoriet</button>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>Stress Support Gummy</h3>
+                        <img src="images/stress-support.jpg" alt="Verpakking Stress Support Gummy">
+                        <p>NEW</p>
+                        <p>5 van 5 sterren</p>  
+                        <p>€27,95</p>
+                        <ul>
+                            <li>Ondersteunt de weerstand</li>
+                            <li>Helpt bij vermoeidheid</li>
+                            <li>Zonder toegevoegde suikers</li>
+                        </ul>
+                        <button type="button" aria-label="Favoriet: Stress Support Gummy">Favoriet</button>
+                    </article>
+                </li>
+            </ul>
+            <a href="nieuw.html">Shop new arrivals</a>
+        </section>
+
+        <section>
+            <hgroup>  <!-- bron 3 -->
+                <p>CABAU QUIZ</p>
+                <h2>Weet je niet zeker wat je nodig hebt?</h2>
+            </hgroup>
+            <img src="images/cabau-presentatie.jpg" alt="Presentatie van CABAU producten">
+            <p>Ontdek met een paar korte vragen welke producten perfect bij jou passen. Doe de CABAU Quiz en ontvang direct een persoonlijk advies op maat. Let's bloom together!</p>
+            <a href="quiz.html">Doe de CABAU quiz</a>
+        </section>
+
+        <section>
+            <h2>Starterspakketten</h2>
+            <p>Meer van jouw CABAU favorieten, voor een fijnere prijs.</p>
+            <ul>
+                <li>
+                    <article>
+                        <h3>Breakfast Pack</h3>
+                        <img src="images/breakfast-pack.jpg" alt="CABAU Breakfast Pack">
+                        <p>Tot 11% korting</p>
+                        <p>4,5 van 5 sterren</p>
+                        <p>€24,95 <s>€27,90</s></p>   <!-- bron 4 -->
+                        <ul>
+                            <li>Klaar in 3 minuten</li>
+                            <li>22g eiwit per maaltijd</li>
+                            <li>Twee ontbijtjes, één bundel</li>
+                        </ul>
+                        <button type="button" aria-label="Favoriet: Breakfast Pack">Favoriet</button>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>4-Week Lose Starterspakket</h3>
+                        <img src="images/week-loss.jpg" alt="CABAU 4-Week Lose Starterspakket">
+                        <p>Tot 47% korting</p>
+                        <p>Bundle deal</p>
+                        <p>4,5 van 5 sterren</p>
+                        <p>€79,95 <s>€149,95</s></p>  <!-- bron 4 -->
+                        <ul>
+                            <li>Inclusief onze favorieten</li>
+                            <li>Voor een complete start</li>
+                            <li>Begin klein, voel je goed</li>
+                        </ul>
+                        <button type="button" aria-label="Favoriet: 4-Week Lose Starterspakket">Favoriet</button>
+                    </article>
+                </li>
+            </ul>
+            <a href="voordeelpakketten.html">Shop voordeelpakketten</a>
+        </section>
+
+        <section>
+            <hgroup>   <!-- Bron 3 -->
+                <p>CABAU BLOOM CLUB</p>
+                <h2>Ons loyaliteitsprogramma</h2>
+            </hgroup>
+            <img src="images/cabau-lifestyle.jpg" alt="Vrouw met CABAU producten">
+            <p>Verdien spaarpunten elke keer dat je winkelt en wissel punten in voor exclusieve beloningen en voordelen. Word lid van de Bloom Club en krijg meteen 75 spaarpunten.</p>
+            <a href="bloomclub.html">Meld je gratis aan</a>
+        </section>
+
+        <section>
+            <h2>Own Your Journey. Join the Lifestyle.</h2>
+            <button type="button">Vorige video</button>
+            <video controls preload="metadata">
+                <source src="videos/lifestyle.mp4" type="video/mp4">
+                Je browser ondersteunt deze video niet.
+            </video>
+            <button type="button">Volgende video</button>
+        </section>
+    </main>
+
+    <footer>
+        <nav aria-label="Community">
+            <h2>Community</h2>
+            <ul>
+                <li><a href="app.html">Cabau App</a></li>
+                <li><a href="blog.html">Cabau Blog</a></li>
+                <li><a href="subscriptions.html">Cabau Subscriptions</a></li>
+                <li><a href="giftcards.html">Giftcards</a></li>
+                <li><a href="creative-hub.html">Creative Hub</a></li>
+                <li><a href="bloom-journeys.html">Bloom Journeys</a></li>
+                <li><a href="bloom-talk.html">Bloom Talk</a></li>
+                <li><a href="bloomclub.html">Bloom Club</a></li>
+            </ul>
+        </nav>
+
+        <nav aria-label="Informatie">
+            <h2>Informatie</h2>
+            <ul>
+                <li><a href="account.html">Mijn account</a></li>
+                <li><a href="ons-verhaal.html">Ons verhaal</a></li>
+                <li><a href="vacatures.html">Vacatures</a></li>
+                <li><a href="recensies.html">Recensies</a></li>
+                <li><a href="retourneren.html">Retourneren</a></li>
+                <li><a href="hulp.html">Hulp &amp; Ondersteuning</a></li>
+                <li><a href="samenwerken.html">Zakelijk / Samenwerken</a></li>
+                <li><a href="retail-partners.html">Retail &amp; Partners</a></li>
+            </ul>
+        </nav>
+
+        <section>
+            <h2>Loyaliteitsprogramma</h2>
+            <p>Word gratis lid van onze Bloom Club en spaar voor korting, exclusieve producten en nog veel meer voordelen.</p>
+            <a href="bloomclub.html">Bekijk beloningen</a>
+        </section>
+
+        <section>
+            <h2>Ontvang 10% korting op je eerste order</h2>
+            <p>Meld je aan om op de hoogte te blijven van het laatste nieuws en de nieuwste producten.</p>
+            <form action="#" method="get">
+                <label>
+                    E-mailadres
+                    <input type="email" name="email" required>
+                </label>
+                <button type="submit">Aanmelden</button>
+            </form>
+        </section>
+
+        <label>
+            Taal
+            <select name="taal">
+                <option value="nl">Nederlands</option>
+                <option value="en">English</option>
+            </select>
+        </label>
+
+        <nav aria-label="Sociale media">
+            <ul>
+                <li><a href="https://www.instagram.com/">Instagram</a></li>
+                <li><a href="https://www.facebook.com/">Facebook</a></li>
+                <li><a href="https://www.tiktok.com/">TikTok</a></li>
+                <li><a href="https://www.youtube.com/">YouTube</a></li>
+            </ul>
+        </nav>
+
+        <nav aria-label="Juridische informatie">
+            <ul>
+                <li><a href="retourneren.html">Retourneren</a></li>
+                <li><a href="voorwaarden.html">Algemene voorwaarden</a></li>
+                <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+        </nav>
+    </footer>
 </body>
-	
 </html>

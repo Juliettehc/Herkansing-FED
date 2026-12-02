@@ -118,6 +118,41 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   hier dit ging goed & dit was lastig (neem ook screenshots op van delen van je website en code)
 
 
+   ### Verbeterpunten homepage (index.html) (Claude)
+
+- De teksten op de knoppen duidelijker gemaakt, bijvoorbeeld 'Vorig product' in plaats van 'Vorige'.
+
+- De favorietknoppen een aria-label gegeven met de naam van het product, zodat iemand met een screenreader ook weet om welk product het gaat.
+
+- De sterrenbeoordelingen uitgeschreven als tekst, zodat ze ook begrijpelijk zijn voor iemand met een screenreader.
+
+- Een aantal onderdelen toegevoegd die ik nog was vergeten.
+   
+
+
+### Verbeterpunten Bloom Club (bloomclub.html) (Claude)
+
+- De teksten op de knoppen duidelijker gemaakt, bijvoorbeeld 'Volgend ledenvoordeel'.
+
+- Beter gelet op dezelfde opbouw van de header en footer op beide pagina's.
+
+### Mijn eigen keuzes en aanpassingen
+- Ik heb ervoor gekozen om één videocarrousel na te maken in plaats van twee. Omdat de werking hetzelfde is, wil ik mijn tijd liever besteden aan andere micro-interacties.
+
+- Ik gebruik `<hgroup>` om een kop en de bijbehorende kleine tekst bij elkaar te houden. Dit element kende ik eerst nog niet.
+
+- AI adviseerde mij om `<del>` te gebruiken voor de oude productprijzen. Ik heb dit zelf in twijfel getrokken en AI gecorrigeerd. Het element `<s>` past hier beter, omdat de oude prijs niet meer actueel is en niet uit het document is verwijderd.
+
+### Mijn reflectie
+
+Ik heb vooral geleerd dat ik beter moet nadenken over hoe iemand met een screenreader of spraakbediening mijn website gebruikt. Kleine dingen, zoals de tekst op een knop, kunnen hierin al een verschil maken. Hier had ik zelf nog niet genoeg over nagedacht.
+
+Ook heb ik gemerkt dat AI niet altijd het juiste antwoord geeft. Bij het gebruik van `<del>` kwam ik er zelf achter dat `<s>` beter paste. Ik vind het daarom belangrijk om de feedback van AI kritisch te bekijken en te begrijpen waarom ik bepaalde HTML-elementen gebruik.
+
+Daarnaast heb ik geleerd dat ik beter moet letten op de consistentie tussen mijn twee pagina's.
+
+
+
   ### Agenda voor meeting
   samen met je groepje opstellen
 
@@ -257,7 +292,8 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   Nb. Vermeld de bronnen ook in je code.
 
   1. bron 1
-  2. bron 2
-  3. ...
+  2. Claude (AI) – Gevraagd om de HTML van mijn homepage (index.html) en Bloom Club-pagina (bloomclub.html) te controleren op semantiek en toegankelijkheid, feedback te geven en de verbeterpunten overzichtelijk op een rijtje te zetten.
+  3. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/hgroup 
+  4. Google – Zoekopdracht: 'Welke code in HTML gebruiken voor oude prijzen?'. Gebruikt om te achterhalen waarom `<s>` beter past dan `<del>` bij oude productprijzen.
 
 </details>
